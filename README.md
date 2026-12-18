@@ -1,7 +1,5 @@
-name = input("Enter student name: ")
-grade = float(input("Enter your grade: "))
+# Student Results Checker
 
-if grade >= 50:
-    print(name, "Passed!")
-else:
-    print(name, "Failed!")
+A simple Python program to check student results.
+
+The user enters name and grade, and the program shows if the student Passed or Failed.
